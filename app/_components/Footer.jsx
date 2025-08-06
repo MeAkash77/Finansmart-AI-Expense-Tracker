@@ -45,7 +45,7 @@ function Footer() {
         
         {/* Copyright */}
         <div className="text-center text-sm text-gray-500">
-          <p>© {currentYear} FinanSmart. All rights reserved.</p>
+          <p>© {currentYear} FinanSmart. (Akash) All rights reserved.</p>
           <p className="mt-1">Secure financial tracking for your peace of mind</p>
         </div>
       </div>
